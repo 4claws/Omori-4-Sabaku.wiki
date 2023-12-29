@@ -17,4 +17,4 @@ Equipaggiando ad Omori l'Universal Remote (charm), interagisci con le 3 tv che s
 <summary>
 cosa troverai
 </summary>
-<img alt="<img alt="entratascuola.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui troverai l'evento che hai già visto passando nell'entrata al Castello di sweetheart, cioè il corridoio della scuola con Omori che fa il provola con tutte le Aubrey </p> </detail open>
+<img align="left" <img alt="entratascuola.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui troverai l'evento che hai già visto passando nell'entrata al Castello di sweetheart, cioè il corridoio della scuola con Omori che fa il provola con tutte le Aubrey </p> </detail open>
