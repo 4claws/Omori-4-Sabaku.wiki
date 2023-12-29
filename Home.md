@@ -16,4 +16,4 @@ Equipaggiando ad Omori l'Universal Remote (charm), interagisci con le 3 tv che s
 <summary>
 cosa troverai
 </summary>
-<img alt="![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/008e02d4-84fb-4e87-902c-00240524e8b1)"> </p> </detail>
+<img alt="<img alt="entratascuola.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> </p> </detail>
