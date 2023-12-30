@@ -37,3 +37,11 @@ cosa troverai
 
 <h4> 2. Tv nella Colonia delle Bulbotalpe </h4>
 <em>A partire da One Day left, disponibile solo nella Hikikomori Route.</em> Dirigiti nella colonia delle Bulbotalpe nell'Otherworld
+
+<img alt="tvbulbotalpe.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/tvbulbotalpe.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
+<details>
+<summary>
+cosa troverai
+</summary>
+<p> <img align="left" <img alt="GLITCH_MAP.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/GLITCH_MAP.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui entrerai nella Glitch Map  <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+</details>
