@@ -12,7 +12,7 @@ Equipaggiando ad Omori l'Universal Remote (charm), interagisci con le 3 tv che s
 
 <div>
 <h4> 1. Tv gigante </h4>
-
+<em>Disponibile dai Two Days Left, dopo la sconfitta di HUMPHREY, in tutte le route</em>
 <p> <img align="left <img alt="tv gigante.jpg" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/tv%20gigante.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
 <details>
@@ -25,8 +25,8 @@ cosa troverai
 <div>
 <p>
 <h4> 2. Tv nella discarica </h4>
-<em>A partire da One Day left.</em> Nella zona in cui hai sconfitto DOWNLOAD WINDOW ed interagendo con una tv. </p>
-<br/><br/><br/><br/> <img alt="entrata window.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entrata%20window.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
+<em>A partire da One Day left, disponibile solo nella Hikikomori Route.</em> Nella zona in cui hai sconfitto DOWNLOAD WINDOW ed interagendo con una tv. </p>
+<br/> <img alt="entrata window.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entrata%20window.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 </div>
 <details>
 <summary>
@@ -34,3 +34,6 @@ cosa troverai
 </summary>
 <p> <img align="left" <img alt="STATIC_WORLD.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/STATIC_WORLD.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui troverai l'entrata al mondo statico.  <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>
+
+<h4> 2. Tv nella Colonia delle Bulbotalpe </h4>
+<em>A partire da One Day left, disponibile solo nella Hikikomori Route.</em> Dirigiti nella colonia delle Bulbotalpe nell'Otherworld
