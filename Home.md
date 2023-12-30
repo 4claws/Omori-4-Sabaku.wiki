@@ -25,6 +25,12 @@ cosa troverai
 <div>
 <p>
 <h4> 2. Tv nella discarica </h4>
-<em>A partire da One Day left.</em>  </p>
+<em>A partire da One Day left.</em> Nella zona in cui hai sconfitto DOWNLOAD WINDOW ed interagendo con una tv. </p>
 <br/><br/><br/><br/> <img alt="entrata window.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entrata%20window.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 </div>
+<details>
+<summary>
+cosa troverai
+</summary>
+<p> <img align="left" <img alt="STATIC_WORLD.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/STATIC_WORLD.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui troverai l'entrata al mondo statico.  <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+</details>
