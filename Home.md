@@ -13,7 +13,7 @@ Equipaggiando ad Omori l'Universal Remote (charm), interagisci con le 3 tv che s
 <div>
 <h4> 1. Tv gigante </h4>
 
-![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/b73aa424-afa9-44c6-9bbf-d54b9a630afb)
+<p> <img align="left <img alt="tv gigante.jpg" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/tv%20gigante.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
 <details>
 <summary>
@@ -23,8 +23,8 @@ cosa troverai
 </details>  </div>
 
 <div>
-<p align="down">
+<p>
 <h4> 2. Tv nella discarica </h4>
-</p>
-<img src="https://github.com/4claws/Omori-4-Sabaku/assets/86383956/857a3e25-4a64-47ca-adc1-98b19c0d701d" width="400" height="400"/>
+<em>A partire da One Day left.</em>  </p>
+<br/><br/><br/><br/> <img alt="entrata window.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entrata%20window.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 </div>
