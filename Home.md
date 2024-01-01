@@ -53,18 +53,16 @@ cosa troverai
 
 
 ### Castello di Sweetheart
-![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/334bbfd4-19f2-4dca-9b77-f6019cb46c80)
-
+![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/c4c3aca3-296c-40d9-a7a6-2ea736425a42)
 
 <details>
 <summary>
 cosa troverai
 </summary>
-<p> <img align="left" <img alt="entratascuola.PNG"  src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img alt="bsorsi.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsorsi.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>  </div>
 
-![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/61c565b7-faf8-4c07-8b7d-fe2471658a58)
-
+![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/ae4ef87e-b3f9-441e-b7ff-f83d782ccbd2)
 <details>
 <summary>
 cosa troverai
@@ -72,7 +70,7 @@ cosa troverai
 <p> <img align="left" <img alt="entratascuola.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>  </div>
 
-![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/268df079-9dc6-449f-9e81-fe6df29b9d40)
+![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/07475524-e6b2-43d2-bf79-44630e9ef13b)
 
 <details>
 <summary>
