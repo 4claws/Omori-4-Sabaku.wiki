@@ -11,6 +11,11 @@ Ti consigliamo di **NON** andare a cercare tutte le entrate in game, non aggiung
 Equipaggiando ad Omori l'Universal Remote (charm), interagisci con le 3 tv che si trovano nell'Otherworld
 
 <div>
+
+
+
+
+
 <h4> 1. Tv gigante </h4>
 <em>Disponibile dai Two Days Left, dopo la sconfitta di HUMPHREY, in tutte le route</em>
 <p> <img align="left <img alt="tv gigante.jpg" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/tv%20gigante.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
@@ -45,3 +50,42 @@ cosa troverai
 </summary>
 <p> <img align="left" <img alt="GLITCH_MAP.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/GLITCH_MAP.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui entrerai nella Glitch Map  <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>
+
+
+### Castello di Sweetheart
+![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/334bbfd4-19f2-4dca-9b77-f6019cb46c80)
+
+
+<details>
+<summary>
+cosa troverai
+</summary>
+<p> <img align="left" <img alt="entratascuola.PNG"  src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+</details>  </div>
+
+![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/61c565b7-faf8-4c07-8b7d-fe2471658a58)
+
+<details>
+<summary>
+cosa troverai
+</summary>
+<p> <img align="left" <img alt="entratascuola.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+</details>  </div>
+
+![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/268df079-9dc6-449f-9e81-fe6df29b9d40)
+
+<details>
+<summary>
+cosa troverai
+</summary>
+<p> <img align="left" <img alt="entratascuola.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+</details>  </div>
+
+
+
+
+
+
+![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/da27cb8e-70d5-4408-8db8-d9f08e8193ef)
+
+
