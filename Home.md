@@ -47,7 +47,7 @@ cosa troverai
 </details>
 
 *  ### La conchiglia
-<em>In One day Left</em> presso il pozzo a nord del lago per andare nel Deep Well. </br> Troverai una conchiglia: interagisci 4 volte, entra nel pozzo ed esci nuovamente (sempre dall'entrata superiore).<br/><br/>
+<em>In One day Left</em> presso il pozzo a nord del lago per andare nel Deep Well. <br/> Troverai una conchiglia: interagisci 4 volte, entra nel pozzo ed esci nuovamente (sempre dall'entrata superiore).<br/><br/>
 
 <img alt="conchiglia.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/conchiglia.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
@@ -55,7 +55,7 @@ cosa troverai
 <summary>
 cosa troverai
 </summary>
-<p> <img align="left" <img alt="spiaggia.PNG" width="759" height="418" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/spiaggia.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> <strong>Pink Beach</strong> <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img align="left" <img alt="spiaggia.PNG" width="759" height="418" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/spiaggia.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> <strong>Pink Beach</strong> <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>  </div>
 
 *  ### La bambola
@@ -67,11 +67,11 @@ Interagisci con la bambola finché non prende le sembianze di Omori; quindi, int
 <summary>
 cosa troverai
 </summary>
-<p> <img alt="bsdoll.PNG" width="759" height="418" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsdoll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> <strong>Faces of Omori</strong> <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img align="left" <img alt="bsdoll.PNG" width="759" height="418" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsdoll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> <strong>Faces of Omori</strong> <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>  </div>
 
 *  ### Stanza degli orsi
-Nel castello di Sweetheart, dopo esser entrato nella botola presente nel giardino, si arriva alla tua amata stanza degli orsi. In _One Day Left_, guardando attraverso il buco nel muro, potrai accedere al Black Space
+In _One Day Left_, nel castello di Sweetheart. <br/> Dopo esser entrato nella botola presente nel giardino, si arriva alla tua amata stanza degli orsi.  Guardando attraverso il buco nel muro, potrai accedere al Black Space
 
 <img alt="entrataorsi.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entrataorsi.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
