@@ -144,3 +144,5 @@ _Quando giungerà quel momento, torna da me. Tu, con gli occhi vacui._ <br/>
 _La tua anima è divisa, ma puoi scegliere una sola strada da percorrere._ <br/>
 _Sarà interessante vedere cosa ne farai di questo palazzo."_ <br/>
 </p>
+
+## Finali
