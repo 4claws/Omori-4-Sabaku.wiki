@@ -62,12 +62,12 @@ cosa troverai
 <p> <img alt="bsorsi.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsorsi.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>  </div>
 
-![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/ae4ef87e-b3f9-441e-b7ff-f83d782ccbd2)
+![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/97fa4a0a-d245-4eed-8446-7565d2c311fd)
 <details>
 <summary>
 cosa troverai
 </summary>
-<p> <img align="left" <img alt="entratascuola.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img alt="bsdoll.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsdoll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>  </div>
 
 ![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/07475524-e6b2-43d2-bf79-44630e9ef13b)
@@ -76,8 +76,10 @@ cosa troverai
 <summary>
 cosa troverai
 </summary>
-<p> <img align="left" <img alt="entratascuola.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img align="left" <img alt="spiaggia.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/spiaggia.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>  </div>
+
+![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/a5746dce-9011-4788-83a3-cbf837261a1c)
 
 
 
