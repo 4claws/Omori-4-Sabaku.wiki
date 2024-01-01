@@ -108,5 +108,10 @@ Di seguito, le entrate che hai già visitato.
 Non ti ricordi la strada?
 </summary>
 <p> <img align="left" <img alt="strada per keeper.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/strada%20per%20keeper.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"><br/> 
-Vai nella sezione sinistra del Castello, scendi e poi entra nella tenda a destra <br/><br/> </p>
+Vai nella sezione sinistra del Castello, scendi e poi entra nella tenda a destra <br/><br/><br/><br/> <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/></p></details>  </div>
+
+<strong> Cosa ti disse </strong>
+
+
+
 
