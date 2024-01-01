@@ -80,7 +80,7 @@ In _One Day Left_, nel castello di Sweetheart. <br/> Dopo esser entrato nella bo
 cosa troverai
 </summary>
 <p> <img align="left" <img alt="bsorsi.PNG" width="759" height="418" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsorsi.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"><br/> 
-<strong>Behind the Door</strong> <br/><br/> </p>
+<strong>Behind the Door</strong> <br/><br/><br/><br/><br/><br/><br/><br/> <br/><br/><br/><br/><br/><br/><br/><br/></p>
 
 </details>  </div>
 
