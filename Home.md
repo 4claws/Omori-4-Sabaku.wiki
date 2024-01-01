@@ -66,7 +66,7 @@ cosa troverai
 <summary>
 cosa troverai
 </summary>
-<p> <img alt="bsdoll.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsdoll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img alt="bsdoll.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsdoll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **Faces of Omori** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>  </div>
 
 *  ### Stanza degli orsi
