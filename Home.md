@@ -85,11 +85,17 @@ cosa troverai
 </details>  </div>
 
 
+### La Grata.
 
+In qualsiasi momento. Nella via che porta al Custode del Castello. <br/>
+Con Omori, fissa la grata per 9 secondi. <br/> A seconda della route che stai facendo, ti condurrà in due luoghi differenti
 
 
 
 ![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/a5746dce-9011-4788-83a3-cbf837261a1c)
+
+Questo è un video dove mostra entrambe le zone a cui conduce. 
+[Hikikomori Route](https://youtu.be/h8M3FtzFb_Y?feature=shared&t=95) [Sunny Route](https://youtu.be/h8M3FtzFb_Y?feature=shared&t=166)
 
 
 
