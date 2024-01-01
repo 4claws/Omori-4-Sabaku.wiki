@@ -46,6 +46,22 @@ cosa troverai
 <p> <img align="left" <img alt="GLITCH_MAP.png" width="859" height="518"  src="https://github.com/4claws/Omori-4-Sabaku/blob/main/GLITCH_MAP.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui entrerai nella Glitch Map  <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>
 
+![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/07475524-e6b2-43d2-bf79-44630e9ef13b)
+
+<details>
+<summary>
+cosa troverai
+</summary>
+<p> <img align="left" <img alt="spiaggia.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/spiaggia.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+</details>  </div>
+
+![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/97fa4a0a-d245-4eed-8446-7565d2c311fd)
+<details>
+<summary>
+cosa troverai
+</summary>
+<p> <img alt="bsdoll.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsdoll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+</details>  </div>
 
 *  ### Stanza degli orsi
 Nel castello di Sweetheart, dopo esser entrato nella botola presente nel giardino, si arriva alla tua amata stanza degli orsi. In _One Day Left_, guardando attraverso il buco nel muro, potrai accedere al Black Space
@@ -61,22 +77,9 @@ cosa troverai
 
 </details>  </div>
 
-![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/97fa4a0a-d245-4eed-8446-7565d2c311fd)
-<details>
-<summary>
-cosa troverai
-</summary>
-<p> <img alt="bsdoll.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsdoll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
-</details>  </div>
 
-![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/07475524-e6b2-43d2-bf79-44630e9ef13b)
 
-<details>
-<summary>
-cosa troverai
-</summary>
-<p> <img align="left" <img alt="spiaggia.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/spiaggia.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
-</details>  </div>
+
 
 ![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/a5746dce-9011-4788-83a3-cbf837261a1c)
 
