@@ -111,17 +111,18 @@ Non ti ricordi la strada?
 Vai nella sezione sinistra del Castello, scendi e poi entra nella tenda a destra <br/><br/><br/><br/> <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/></p></details>  </div>
 
 <strong> Cosa ti disse </strong>
+<p> <p class="text-center">
 
-"Avete coraggio a parlare con me, giovani. Ditemi, vi sta piacendo il castello di Sweetheart?
-Quella ragazza... È davvero complessa.
-Questa dimora prende la forma dei desideri più profondi del suo padrone. 
-Un posto in cui poter far ritorno. Un luogo da poter chiamare casa.
-Sweetheart venne da me molto tempo fa, quando ancora era una povera ragazza dal deserto... e mi pregò in ginocchio di rendere questo posto casa sua.
-Le ho dato ciò che desiderava. Un castello pieno di ricchezze, servi pronti a soddisfare ogni sua esigenza, un palco su cui poter sfoggiare tutto il suo potere.
-Tuttavia, ancora oggi, vuole sempre di più. Dev'essere una maledizione.
-Presto andrà via e non farà più ritorno. Lo so con certezza.
-E quando saprò con certezza che avrà trovato dimora altrove, cercherò un nuovo padrone.
-Quando giungerà quel momento, torna da me. Tu, con gli occhi vacui. 
-La tua anima è divisa, ma puoi scegliere una sola strada da percorrere.
-Sarà interessante vedere cosa ne farai di questo palazzo."
-
+-_"Avete coraggio a parlare con me, giovani. Ditemi, vi sta piacendo il castello di Sweetheart?_ <br/>
+-_Quella ragazza... È davvero complessa._ <br/>
+_Questa dimora prende la forma dei desideri più profondi del suo padrone._ <br/>
+_Un posto in cui poter far ritorno. Un luogo da poter chiamare casa._ <br/>
+_Sweetheart venne da me molto tempo fa, quando ancora era una povera ragazza dal deserto... e mi pregò in ginocchio di rendere questo posto casa sua._<br/>
+_Le ho dato ciò che desiderava. Un castello pieno di ricchezze, servi pronti a soddisfare ogni sua esigenza, un palco su cui poter sfoggiare tutto il suo potere._ <br/>
+_Tuttavia, ancora oggi, vuole sempre di più. Dev'essere una maledizione._ <br/>
+_Presto andrà via e non farà più ritorno. Lo so con certezza._ <br/>
+_E quando saprò con certezza che avrà trovato dimora altrove, cercherò un nuovo padrone._ <br/>
+_Quando giungerà quel momento, torna da me. Tu, con gli occhi vacui._ <br/>
+_La tua anima è divisa, ma puoi scegliere una sola strada da percorrere._ <br/>
+_Sarà interessante vedere cosa ne farai di questo palazzo."_ <br/>
+</p>
