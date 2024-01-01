@@ -7,17 +7,10 @@ Come hai visto, nell'Headspace ci sono diverse entrate per il Blackspace. Quelle
 Ti consigliamo di **NON** andare a cercare tutte le entrate in game, non aggiungerebbe molto alla tua esperienza. Ma ti mettiamo un save (dove non c'è stato accesso al Black 2), nel caso in cui vuoi proprio rivederti qualche luogo particolare. _`_ATTENZIONE DA VERIFICARE_`_
 
 
-*  ### Le TV
-Equipaggiando ad Omori l'Universal Remote (charm), interagisci con le 3 tv che si trovano nell'Otherworld
+*  ### Televisore gigante
 
-<div>
-
-
-
-
-
-<h4> 1. Tv gigante </h4>
 <em>Disponibile dai Two Days Left, dopo la sconfitta di HUMPHREY, in tutte le route</em>
+Equipaggia ad Omori il charm Universal Remote ed interagisci con il televisore.
 <p> <img align="left <img alt="tv gigante.jpg" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/tv%20gigante.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
 <details>
@@ -29,8 +22,10 @@ cosa troverai
 
 <div>
 <p>
-<h4> 2. Tv nella discarica </h4>
-<em>A partire da One Day left, disponibile solo nella Hikikomori Route.</em> Nella zona in cui hai sconfitto DOWNLOAD WINDOW ed interagendo con una tv. </p>
+
+*  ### Televisore nella discarica
+
+<em>A partire da One Day left, disponibile solo nella Hikikomori Route.</em> Nella zona in cui hai sconfitto DOWNLOAD WINDOW ed interagendo con una tv (sempre con l'Universal Remote equipaggiato) </p>
 <br/> <img alt="entrata window.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entrata%20window.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 </div>
 <details>
@@ -40,7 +35,7 @@ cosa troverai
 <p> <img align="left" <img alt="STATIC_WORLD.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/STATIC_WORLD.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui troverai l'entrata al mondo statico.  <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>
 
-<h4> 2. Tv nella Colonia delle Bulbotalpe </h4>
+*  ### Televisore nella colonia delle bulbotalpe
 <em>A partire da One Day left, disponibile solo nella Hikikomori Route.</em> Dirigiti nella colonia delle Bulbotalpe nell'Otherworld
 
 <img alt="tvbulbotalpe.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/tvbulbotalpe.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
