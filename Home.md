@@ -46,21 +46,27 @@ cosa troverai
 <p> <img align="left" <img alt="GLITCH_MAP.png" width="859" height="518"  src="https://github.com/4claws/Omori-4-Sabaku/blob/main/GLITCH_MAP.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui entrerai nella Glitch Map  <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>
 
-![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/07475524-e6b2-43d2-bf79-44630e9ef13b)
+*  ### La conchiglia
+<em>In One day Left</em> presso il pozzo a nord del lago per andare nel Deep Well, troverai una conchiglia: interagisci 4 volte, entra nel pozzo ed esci nuovamente (sempre dall'entrata superiore).<br/><br/>
+
+<img alt="conchiglia.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/conchiglia.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
 <details>
 <summary>
 cosa troverai
 </summary>
-<p> <img align="left" <img alt="spiaggia.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/spiaggia.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img align="left" <img alt="spiaggia.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/spiaggia.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>  </div>
 
-![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/97fa4a0a-d245-4eed-8446-7565d2c311fd)
+*  ### La bambola
+
+<img alt="doll.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/doll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
+
 <details>
 <summary>
 cosa troverai
 </summary>
-<p> <img alt="bsdoll.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsdoll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img alt="bsdoll.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsdoll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>  </div>
 
 *  ### Stanza degli orsi
@@ -72,8 +78,8 @@ Nel castello di Sweetheart, dopo esser entrato nella botola presente nel giardin
 <summary>
 cosa troverai
 </summary>
-<p> <img alt="bsorsi.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsorsi.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"><br/> 
-**Behind the Door** <br/><br/> </p>
+<p> <img align="left" <img alt="bsorsi.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsorsi.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"><br/> 
+<strong>Behind the Door</strong> <br/><br/> </p>
 
 </details>  </div>
 
