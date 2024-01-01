@@ -85,11 +85,10 @@ cosa troverai
 </details>  </div>
 
 
-### La Grata.
+*  ### La Grata
 
 In qualsiasi momento. Nella via che porta al Custode del Castello. <br/>
 Con Omori, fissa la grata per 9 secondi. <br/> A seconda della route che stai facendo, ti condurrà in due luoghi differenti
-
 
 
 ![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/a5746dce-9011-4788-83a3-cbf837261a1c)
@@ -97,11 +96,17 @@ Con Omori, fissa la grata per 9 secondi. <br/> A seconda della route che stai fa
 Questo è un video dove mostra entrambe le zone a cui conduce. 
 [Hikikomori Route](https://youtu.be/h8M3FtzFb_Y?feature=shared&t=95) [Sunny Route](https://youtu.be/h8M3FtzFb_Y?feature=shared&t=166)
 
-
-
-
-
+*  ### Entrate già visitate
+Di seguito, le entrate che hai già visitato.
 
 ![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/da27cb8e-70d5-4408-8db8-d9f08e8193ef)
 
+## Keeper
+È giunto il momento di andare a fare due chiacchiere con il Custode del Castello di Sweetheart.
+<details>
+<summary>
+Non ti ricordi la strada?
+</summary>
+<p> <img align="left" <img alt="strada per keeper.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/strada%20per%20keeper.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"><br/> 
+Vai nella sezione sinistra del Castello, scendi e poi entra nella tenda a destra <br/><br/> </p>
 
