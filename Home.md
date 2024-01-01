@@ -9,7 +9,7 @@ Ti consigliamo di **NON** andare a cercare tutte le entrate in game, non aggiung
 
 *  ### Televisore gigante
 
-<em>Disponibile dai Two Days Left, dopo la sconfitta di HUMPHREY, in tutte le route</em>
+<em>Disponibile dai Two Days Left, dopo la sconfitta di HUMPHREY, in tutte le route</em> <br/>
 Equipaggia ad Omori il charm Universal Remote ed interagisci con il televisore.
 <p> <img align="left <img alt="tv gigante.jpg" width="859" height="518"src="https://github.com/4claws/Omori-4-Sabaku/blob/main/tv%20gigante.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
@@ -25,7 +25,7 @@ cosa troverai
 
 
 *  ### Televisore nella discarica
-<em>A partire da One Day left, disponibile solo nella Hikikomori Route.</em> Nella zona in cui hai sconfitto DOWNLOAD WINDOW ed interagendo con una tv (sempre con l'Universal Remote equipaggiato) </p>
+<em>A partire da One Day left, disponibile solo nella Hikikomori Route.</em> <br/> Nella zona in cui hai sconfitto DOWNLOAD WINDOW ed interagendo con una tv (sempre con l'Universal Remote) </p>
 <img alt="entrata window.png" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entrata%20window.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 </div>
 <details>
@@ -59,14 +59,15 @@ cosa troverai
 </details>  </div>
 
 *  ### La bambola
-
+Al secondo piano del Last Resort, in One Day Left. <br/>
+Interagisci con la bambola finché non prende le sembianze di Omori; quindi, interagiscici ancora una volta.
 <img alt="doll.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/doll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
 <details>
 <summary>
 cosa troverai
 </summary>
-<p> <img alt="bsdoll.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsdoll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **Faces of Omori** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img alt="bsdoll.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsdoll.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> <strong>Faces of Omori</strong> <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>  </div>
 
 *  ### Stanza degli orsi
