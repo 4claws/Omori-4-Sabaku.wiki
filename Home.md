@@ -1,10 +1,28 @@
 Mike, ti abbiamo fatto questo documento per riassumere qualche chicca che ancora ti manca. In questo modo potrai andarti a vedere quello che realmente ti interessa senza che ci sia bisogno di farti backseating in chat, rendendo così la live più fluida. Sicuramente ci sfuggirà qualcosa, visto che in Omori i segreti sono infiniti, ma comunque non sono cose fondamentali. Puoi anche solo dare un'occhiata veloce, l'importante è che, **dopo** aver fatto tutto, vai a parlare al [**Keeper**](https://github.com/4claws/Omori-4-Sabaku/wiki#keeper) del Castello di Sweetheart, per poi procedere con i **finali**.
+Cliccando su <details> ti comparirà quanto messo sotto spoiler, quindi apri solo se sei sicuro di non volerlo vedere in game.
+
 Alcune cose saranno messe sotto spoiler per darti la libertà di decidere se leggerle qui o viverle in game.
+## Npc e Microeventi
+*  ### Il fienile
+
+*  ### L'anfratto tra gli alberi
+In Vast Forest, dal teletrasporto, prendi la strada a destra. Interagisci con l'albero, esci e rientra.
+<img alt="Piccolo segreto Vast forest(post Humphrey) pt. 1.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/Piccolo%20segreto%20Vast%20forest(post%20Humphrey)%20pt.%201.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
+
+<details>
+<summary>
+cosa troverai
+</summary>
+<p> <img align="left" <img alt="Piccolo segreto Vast forest pt. 2, dopo aver interagito con l'albero e uscendo e rietrando dalla subarea.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/Piccolo%20segreto%20Vast%20forest%20pt.%202,%20dopo%20aver%20interagito%20con%20l'albero%20e%20uscendo%20e%20rietrando%20dalla%20subarea.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> <br/><br/><br/></p>
+</details>  </div>
+
+
+
 
 ## Entrate Blackspace
 
-Come hai visto, nell'Headspace ci sono diverse entrate per il Blackspace. Quelle che portano al Blackspace 1 sono rivisitabili, mentre quelle del Black2 no (indipendentemente dal luogo d'accesso). 
-Ti consigliamo di **NON** andare a cercare tutte le entrate in game, non aggiungerebbe molto alla tua esperienza. Ma ti mettiamo un save (dove non c'è stato accesso al Black 2), nel caso in cui vuoi proprio rivederti qualche luogo particolare. _`_ATTENZIONE DA VERIFICARE_`_
+Come hai visto, nell'Headspace ci sono diverse entrate per il Blackspace. Le aree del Black Space 2 sono visitabili una volta sola, indipendentemente dal luogo d'accesso; pertanto ti mettiamo a disposizione un save nel caso sia curioso di vedere qualche accesso in particolare.
+Ti consigliamo però di **NON** esplorare in game ogni accesso alternativo, sia per tempistiche, sia perchè non aggiungerebbe molto alla tua esperienza. 
 
 
 *  ### Televisore gigante
