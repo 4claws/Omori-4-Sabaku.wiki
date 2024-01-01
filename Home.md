@@ -11,50 +11,54 @@ Ti consigliamo di **NON** andare a cercare tutte le entrate in game, non aggiung
 
 <em>Disponibile dai Two Days Left, dopo la sconfitta di HUMPHREY, in tutte le route</em>
 Equipaggia ad Omori il charm Universal Remote ed interagisci con il televisore.
-<p> <img align="left <img alt="tv gigante.jpg" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/tv%20gigante.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
+<p> <img align="left <img alt="tv gigante.jpg" width="859" height="518"src="https://github.com/4claws/Omori-4-Sabaku/blob/main/tv%20gigante.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
 <details>
 <summary>
 cosa troverai
 </summary>
-<p> <img align="left" <img alt="entratascuola.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui troverai l'evento che hai già visto passando nell'entrata al Castello di sweetheart, cioè il corridoio della scuola con Omori che fa il provola con tutte le Aubrey <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img align="left" <img alt="entratascuola.PNG" width="859" height="518"  src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui troverai l'evento che hai già visto passando nell'entrata al Castello di sweetheart, cioè il corridoio della scuola con Omori che fa il provola con tutte le Aubrey <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> <br/><br/><br/></p>
 </details>  </div>
 
 <div>
 <p>
 
-*  ### Televisore nella discarica
 
+*  ### Televisore nella discarica
 <em>A partire da One Day left, disponibile solo nella Hikikomori Route.</em> Nella zona in cui hai sconfitto DOWNLOAD WINDOW ed interagendo con una tv (sempre con l'Universal Remote equipaggiato) </p>
-<br/> <img alt="entrata window.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entrata%20window.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
+<img alt="entrata window.png" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entrata%20window.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 </div>
 <details>
 <summary>
 cosa troverai
 </summary>
-<p> <img align="left" <img alt="STATIC_WORLD.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/STATIC_WORLD.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui troverai l'entrata al mondo statico.  <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img align="left" <img alt="STATIC_WORLD.png" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/STATIC_WORLD.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui troverai l'entrata al mondo statico.  <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>
 
 *  ### Televisore nella colonia delle bulbotalpe
 <em>A partire da One Day left, disponibile solo nella Hikikomori Route.</em> Dirigiti nella colonia delle Bulbotalpe nell'Otherworld
 
-<img alt="tvbulbotalpe.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/tvbulbotalpe.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
+<img alt="tvbulbotalpe.png" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/tvbulbotalpe.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 <details>
 <summary>
 cosa troverai
 </summary>
-<p> <img align="left" <img alt="GLITCH_MAP.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/GLITCH_MAP.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui entrerai nella Glitch Map  <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img align="left" <img alt="GLITCH_MAP.png" width="859" height="518"  src="https://github.com/4claws/Omori-4-Sabaku/blob/main/GLITCH_MAP.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> Qui entrerai nella Glitch Map  <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
 </details>
 
 
-### Castello di Sweetheart
-![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/c4c3aca3-296c-40d9-a7a6-2ea736425a42)
+*  ### Stanza degli orsi
+Nel castello di Sweetheart, dopo esser entrato nella botola presente nel giardino, si arriva alla tua amata stanza degli orsi. In _One Day Left_, guardando attraverso il buco nel muro, potrai accedere al Black Space
+
+<img alt="entrataorsi.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entrataorsi.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
 <details>
 <summary>
 cosa troverai
 </summary>
-<p> <img alt="bsorsi.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsorsi.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> **descrizione** <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> </p>
+<p> <img alt="bsorsi.PNG" width="859" height="518" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/bsorsi.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"><br/> 
+**Behind the Door** <br/><br/> </p>
+
 </details>  </div>
 
 ![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/97fa4a0a-d245-4eed-8446-7565d2c311fd)
