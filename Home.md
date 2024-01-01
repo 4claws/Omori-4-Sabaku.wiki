@@ -113,8 +113,8 @@ Vai nella sezione sinistra del Castello, scendi e poi entra nella tenda a destra
 <strong> Cosa ti disse </strong>
 <p> <p class="text-center">
 
--_"Avete coraggio a parlare con me, giovani. Ditemi, vi sta piacendo il castello di Sweetheart?_ <br/>
--_Quella ragazza... È davvero complessa._ <br/>
+_"Avete coraggio a parlare con me, giovani. Ditemi, vi sta piacendo il castello di Sweetheart?_ <br/>
+_Quella ragazza... È davvero complessa._ <br/>
 _Questa dimora prende la forma dei desideri più profondi del suo padrone._ <br/>
 _Un posto in cui poter far ritorno. Un luogo da poter chiamare casa._ <br/>
 _Sweetheart venne da me molto tempo fa, quando ancora era una povera ragazza dal deserto... e mi pregò in ginocchio di rendere questo posto casa sua._<br/>
