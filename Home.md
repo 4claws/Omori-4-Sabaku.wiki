@@ -119,6 +119,8 @@ Di seguito, le entrate che hai già visitato.
 
 ![image](https://github.com/4claws/Omori-4-Sabaku/assets/86383956/da27cb8e-70d5-4408-8db8-d9f08e8193ef)
 
+Se hai usato questo save per recuperarti le varie entrate, torna pure al tuo per proseguire.
+
 ## Keeper
 È giunto il momento di andare a fare due chiacchiere con il Custode del Castello di Sweetheart.
 <details>
@@ -146,3 +148,41 @@ _Sarà interessante vedere cosa ne farai di questo palazzo."_ <br/>
 </p>
 
 ## Finali
+
+È arrivato il momento di tornare allo Spazio Bianco.
+
+<details>
+<summary>
+1. Step
+</summary>
+<p>  Nello Spazio Bianco suicidati per tornare al mondo reale. Esplora la casa. Salva e suicidati <br/></p></details>  </div>
+
+<details>
+<summary>
+2. Step
+</summary>
+<p>  Carica il save e va a dormire <br/> </p></details>  </div>
+
+<details>
+<summary>
+3. Step
+</summary>
+<p>  Scegli prima di tornare allo Spazio Bianco. Se vuoi puoi uscire nella Stanza del Vicino per vedere se è cambiato qualcosa  <br/></p></details>  </div>
+
+<details>
+<summary>
+4. Step
+</summary>
+<p> Nel mondo dei sogni è rimasto tutto uguale, quindi torna pure nel mondo reale. Una volta fatto va a dormire e scegli l'opzione di dormire fino all'alba. Esplora casa e salva  <br/></p></details>  </div>
+
+<details>
+<summary>
+4. Step
+</summary>
+<p> Hai anche qui l'opzione di accoltellarti, lo puoi fare in ogni punto della casa.  <br/></p></details>  </div>
+
+<details>
+<summary>
+5. Step
+</summary>
+<p> Ricarica il salvataggio ed esci di casa  <br/></p></details>  </div>
