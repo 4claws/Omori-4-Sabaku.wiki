@@ -20,6 +20,9 @@ cosa troverai
 <p> <img align="left" <img alt="Piccolo segreto Vast forest pt. 2, dopo aver interagito con l'albero e uscendo e rietrando dalla subarea.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/Piccolo%20segreto%20Vast%20forest%20pt.%202,%20dopo%20aver%20interagito%20con%20l'albero%20e%20uscendo%20e%20rietrando%20dalla%20subarea.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> <br/><br/><br/></p>
 </details>  </div>
 
+*  ### la ciurma
+
+
 *  ### Mr. Outback  [save 1](https://github.com/4claws/Omori-4-Sabaku/blob/2ad8637277b0ac7181c1ae2d88d44a384624e3ca/file1.rpgsave) 
 Come ti hanno detto in chat, è possibile parlare con questo npc dopo aver sconfitto Sweetheart e prima di scendere nella Libreria Perduta, infatti, successivamente si trasforma in una statua.
 [Come lo hai trovato in blind](https://youtube.com/clip/UgkxkPQOm91KF80v76XIlbeIUx58eAZmbxSO?feature=shared)
