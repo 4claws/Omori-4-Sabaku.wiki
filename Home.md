@@ -185,12 +185,12 @@ _Sarà interessante vedere cosa ne farai di questo palazzo."_ <br/>
 
 <details>
 <summary>
-4. Step
+5. Step
 </summary>
 <p> Hai anche qui l'opzione di accoltellarti, lo puoi fare in ogni punto della casa.  <br/></p></details>  </div>
 
 <details>
 <summary>
-5. Step
+6. Step
 </summary>
 <p> Ricarica il salvataggio ed esci di casa  <br/></p></details>  </div>
