@@ -10,7 +10,7 @@ Procedi verso il fienile dell'Otherworld.<br/>
 
 
 *  ### L'anfratto tra gli alberi
-In Vast Forest, dal teletrasporto, prendi la strada a destra. Interagisci con l'albero, esci e rientra.
+In Vast Forest: dal teletrasporto prendi la strada a destra. Entra nella zona tra gli alberi, interagisci con l'albero all'interno, esci e rientra.
 <img alt="Piccolo segreto Vast forest(post Humphrey) pt. 1.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/Piccolo%20segreto%20Vast%20forest(post%20Humphrey)%20pt.%201.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
 <details>
