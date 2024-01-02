@@ -4,6 +4,10 @@ Cliccando su <details> ti comparirà quanto messo sotto spoiler, quindi apri sol
 Alcune cose saranno messe sotto spoiler per darti la libertà di decidere se leggerle qui o viverle in game.
 ## Npc e Microeventi
 *  ### Il fienile
+Procedi verso il fienile dell'Otherworld.<br/>
+[Questo era ciò che avevi visto nel prologo](https://youtu.be/KgNfhjM1Egc?feature=shared&t=68)<br/>
+[Se non riesci a recuperarlo in game, questo è quello che vedresti ora](https://www.youtube.com/watch?v=fGWFrVz1TXo)<br/>
+
 
 *  ### L'anfratto tra gli alberi
 In Vast Forest, dal teletrasporto, prendi la strada a destra. Interagisci con l'albero, esci e rientra.
@@ -19,7 +23,7 @@ cosa troverai
 
 
 
-## Entrate Blackspace
+## Entrate Blackspace 
 
 Come hai visto, nell'Headspace ci sono diverse entrate per il Blackspace. Le aree del Black Space 2 sono visitabili una volta sola, indipendentemente dal luogo d'accesso; pertanto ti mettiamo a disposizione un save nel caso sia curioso di vedere qualche accesso in particolare.
 Ti consigliamo però di **NON** esplorare in game ogni accesso alternativo, sia per tempistiche, sia perchè non aggiungerebbe molto alla tua esperienza. 
