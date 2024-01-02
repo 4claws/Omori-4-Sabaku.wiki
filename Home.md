@@ -20,7 +20,13 @@ cosa troverai
 <p> <img align="left" <img alt="Piccolo segreto Vast forest pt. 2, dopo aver interagito con l'albero e uscendo e rietrando dalla subarea.png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/Piccolo%20segreto%20Vast%20forest%20pt.%202,%20dopo%20aver%20interagito%20con%20l'albero%20e%20uscendo%20e%20rietrando%20dalla%20subarea.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> <br/><br/><br/></p>
 </details>  </div>
 
-*  ### la ciurma
+*  ### la ciurma 
+_non più recuperabile_
+<p> <img align="left" <img alt="Piccolo segreto Lost forest(one day left).png" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/Piccolo%20segreto%20Lost%20forest(one%20day%20left).png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> In One Day Left, se non si completa la Lost Forest, nella Pirefly Forest si troveranno i Pirati Spaziali che cercano Plutone. <br/> <br/> <br/> <br/> <br/> <br/> <br/> <br/> <br/> <br/> <br/> <br/><br/> <br/><br/> <br/> <br/> <br/> <br/> <br/> </p>
+
+*  ### Sweetheart 
+_non più recuperabile_
+ In Three days left, avresti trovato Sweetheart in incognito alla [stazione](https://www.youtube.com/watch?v=4CTq2Za5TNI)  </p>
 
 
 *  ### Mr. Outback  [save 1](https://github.com/4claws/Omori-4-Sabaku/blob/2ad8637277b0ac7181c1ae2d88d44a384624e3ca/file1.rpgsave) 
