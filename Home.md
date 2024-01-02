@@ -33,12 +33,12 @@ _non più recuperabile_
 Come ti hanno detto in chat, è possibile parlare con questo npc dopo aver sconfitto Sweetheart e prima di scendere nella Libreria Perduta, infatti, successivamente si trasforma in una statua.
 [Come lo hai trovato in blind](https://youtube.com/clip/UgkxkPQOm91KF80v76XIlbeIUx58eAZmbxSO?feature=shared)
 
-Questo è, invece, il video del dialogo, se non riesci a recuperarlo con il save.
+Questo è, invece, il [video](https://www.youtube.com/watch?v=aSyGB2ghOas) del dialogo, se non riesci a recuperarlo con il save.
 
 
 ## Entrate Blackspace [save 2](https://github.com/4claws/Omori-4-Sabaku/blob/2ad8637277b0ac7181c1ae2d88d44a384624e3ca/file2.rpgsave)
 
-Come hai visto, nell'Headspace ci sono diverse entrate per il Blackspace. Le aree del Black Space 2 sono visitabili una volta sola, indipendentemente dal luogo d'accesso; pertanto ti mettiamo a disposizione un save nel caso sia curioso di vedere qualche accesso in particolare.
+Come hai visto, nell'Headspace ci sono diverse entrate per il Blackspace. Diverse aree sono visitabili una volta sola; pertanto ti mettiamo a disposizione un save nel caso sia curioso di vedere qualche accesso in particolare.
 Ti consigliamo però di **NON** esplorare in game ogni accesso alternativo, sia per tempistiche, sia perchè non aggiungerebbe molto alla tua esperienza. 
 
 
@@ -52,7 +52,7 @@ Equipaggia ad Omori il charm Universal Remote ed interagisci con il televisore.
 <summary>
 cosa troverai
 </summary>
-<p> <img align="left" <img alt="entratascuola.PNG" width="759" height="418"  src="https://github.com/4claws/Omori-4-Sabaku/blob/main/entratascuola.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> <strong>Aubrey School</strong><br/> Questo è l'evento che hai già visto nell'entrata attraverso le siepi nel giardino di Sweetheart. <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> <br/><br/><br/></p>
+<p> <img align="left" <img alt="scuola2.PNG" src="https://github.com/4claws/Omori-4-Sabaku/blob/main/scuola2.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI"> <strong>Aubrey School</strong><br/> Questo è l'evento che hai già visto nell'entrata attraverso le siepi nel giardino di Sweetheart. <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> <br/><br/><br/></p>
 </details>  </div>
 
 <div>
@@ -203,3 +203,6 @@ _Sarà interessante vedere cosa ne farai di questo palazzo."_ <br/>
 6. Step
 </summary>
 <p> Ricarica il salvataggio ed esci di casa  <br/></p></details>  </div>
+
+
+
